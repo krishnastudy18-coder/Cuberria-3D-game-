@@ -1,0 +1,5 @@
+# Local user configurations and crash dumps
+*.log
+CrashDump*.dmp
+.vs/
+.vscode/
