@@ -21,4 +21,4 @@ Cuberria is an immersive 3D adventure/arcade game. Experience high-quality visua
 * **Engine:** Unity Engine
 * **Render Pipeline:** Universal Render Pipeline (URP) for modern lighting and materials.
 * **Platform:** Windows (PC)
-* **Publisher/Developer:** MayankPlays
+* **Publisher/Developer:**KrishnaPlays 
